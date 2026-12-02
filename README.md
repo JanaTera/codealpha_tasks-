@@ -34,11 +34,22 @@ A student management program developed using C structures and file handling.
 - Delete student records.
 - Store student data using file handling.
 
+## 4. Matrix Operations
+A C program that performs basic matrix operations.
+
+**Features:**
+- Read and display matrices.
+- Matrix addition.
+- Matrix multiplication.
+- Matrix transpose.
+- Validate matrix dimensions before performing operations.
+
 ## Technologies Used
 - C Programming
 - Structures
 - Functions
 - Pointers
 - File Handling
+- Arrays
 - Conditional Statements
 - Switch-Case
