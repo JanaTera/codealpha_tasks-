@@ -23,6 +23,17 @@ A basic calculator developed using C to perform arithmetic operations.
 - Division-by-zero validation.
 - Switch-case statements for operation selection.
 
+## 3. Student Management System
+A student management program developed using C structures and file handling.
+
+**Features:**
+- Add new student records.
+- Display all student records.
+- Search for a student using their ID.
+- Update student information.
+- Delete student records.
+- Store student data using file handling.
+
 ## Technologies Used
 - C Programming
 - Structures
